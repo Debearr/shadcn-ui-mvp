@@ -4,9 +4,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev -p 3003",
     "build": "next build",
-    "start": "next start",
+    "start": "next start -p 3003",
     "lint": "eslint .",
     "lint:fix": "eslint --fix .",
     "typecheck": "tsc --noEmit"
@@ -45,12 +45,14 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.1.11",
+    "autoprefixer": "^10.4.20",
     "@types/node": "^20",
     "@types/react": "19.2.2",
     "@types/react-dom": "19.2.2",
     "eslint": "^9",
     "eslint-config-next": "16.0.0",
     "prettier": "^3.4.2",
+    "postcss": "^8.4.49",
     "tailwindcss": "^4.1.11",
     "typescript": "^5"
   }

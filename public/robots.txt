@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://synqra.app/sitemap.xml
+

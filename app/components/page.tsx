@@ -1,6 +1,15 @@
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogFooter,
+  DialogHeader,
+  DialogTitle,
+  DialogTrigger,
+} from "@/components/ui/dialog"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { ThemeToggle } from "@/components/theme-toggle"
@@ -82,6 +91,38 @@ export default function ComponentsPage() {
                   This is an example card component. Cards can contain any content and are
                   perfect for organizing information.
                 </p>
+              </CardContent>
+            </Card>
+
+            <Card>
+              <CardHeader>
+                <CardTitle>Dialog</CardTitle>
+                <CardDescription>
+                  Accessible modals powered by Radix UI.
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <Dialog>
+                  <DialogTrigger asChild>
+                    <Button>Open Dialog</Button>
+                  </DialogTrigger>
+                  <DialogContent>
+                    <DialogHeader>
+                      <DialogTitle>Schedule maintenance</DialogTitle>
+                      <DialogDescription>
+                        Notify your workspace about upcoming downtime and give them a heads up.
+                      </DialogDescription>
+                    </DialogHeader>
+                    <div className="space-y-2 text-sm text-muted-foreground">
+                      <p>• Choose a time window that impacts the fewest users.</p>
+                      <p>• Provide context for the change so teams can prepare.</p>
+                    </div>
+                    <DialogFooter>
+                      <Button variant="outline">Cancel</Button>
+                      <Button>Confirm</Button>
+                    </DialogFooter>
+                  </DialogContent>
+                </Dialog>
               </CardContent>
             </Card>
           </section>

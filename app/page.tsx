@@ -2,6 +2,7 @@ import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { ThemeToggle } from "@/components/theme-toggle"
+import { FeatureCards } from "@/examples/motion/feature-cards"
 
 export default function Home() {
   return (
@@ -94,26 +95,7 @@ export default function Home() {
 
           <section className="space-y-4">
             <h3 className="text-2xl font-bold">Features</h3>
-            <div className="grid gap-4 md:grid-cols-3">
-              <div className="space-y-2">
-                <h4 className="font-semibold">🎨 Theming</h4>
-                <p className="text-muted-foreground text-sm">
-                  Light and dark mode with easy customization.
-                </p>
-              </div>
-              <div className="space-y-2">
-                <h4 className="font-semibold">♿ Accessible</h4>
-                <p className="text-muted-foreground text-sm">
-                  Built with Radix UI for excellent accessibility.
-                </p>
-              </div>
-              <div className="space-y-2">
-                <h4 className="font-semibold">🚀 Modern</h4>
-                <p className="text-muted-foreground text-sm">
-                  Next.js 16, React 19, and Tailwind CSS 4.
-                </p>
-              </div>
-            </div>
+            <FeatureCards />
           </section>
         </div>
       </main>
